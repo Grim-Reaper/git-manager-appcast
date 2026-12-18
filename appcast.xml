@@ -122,5 +122,19 @@
                 type="application/octet-stream"
                 sparkle:edSignature="dHnVEL17fKeOy5nbTxo1ouxViG6tbHByBgNlOJzCIPB3A5TvO1FTrRJJkyuImWIypoRoAtkwP9t7EDWQEZQ5Bg==" />
         </item>
+        <item>
+            <title>Version 1.4.1</title>
+            <pubDate>Fri, 18 Dec 2026 11:32:53 +0000</pubDate>
+            <sparkle:version>1.4.1</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[New: Protection screen for default and protected branches; clean-up now offers merged remote-only branches and their tags; reuses same-host credentials or asks when git can't sign in.
+Fixes: offers a relaunch instead of freezing when the build is gone; keeps the bundle a running GitManager uses when repackaging; commit detail pane renders cleanly at its narrowest width; correct Force Push (with lease) icon; branch section refreshes correctly after push.]]></description>
+            <enclosure
+                url="https://github.com/Grim-Reaper/git-manager-appcast/releases/download/v1.4.1/GitManager-1.4.1.zip"
+                length="11971379"
+                type="application/octet-stream"
+                sparkle:edSignature="Nzmv6NkiPRSOQAbObHP6D1ROb6v7Koa/r9XEO2pxSdcC+YAKL1R76CdHbuk5MFfehvfLr/3EBXREJoSp0uLXBQ==" />
+        </item>
     </channel>
 </rss>
